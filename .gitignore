@@ -1,0 +1,17 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Node
+resume-ui/node_modules/
+resume-ui/.next/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Temporary files
+backend/temp_*.pdf
